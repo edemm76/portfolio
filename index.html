@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adam Yusli portfolio</title>
+<meta name="claude:search" content="A software engineering developer portfolio with numbered sections: about, a scrolling tech stack strip, selected work cards with case studies and screenshots, how I work, an experience list and contact. Covers a Laravel permit approval system, a Flutter attendance and registration app and a Laravel news verification platform. Minimal modern developer site in the style of a personal Next.js portfolio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fafaf9,#0b0b0c);--card:light-dark(#fff,#141416);--ink:light-dark(#111113,#ededee);--soft:light-dark(#5f6168,#9a9ca3);--line:light-dark(#e6e6e3,#232327);--acc:light-dark(#2f5bff,#7c96ff);--ok:light-dark(#127a3d,#4ade80)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:76px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Geist,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{margin:0;line-height:1.08;font-weight:600;letter-spacing:-.02em}
+a{color:inherit}img{max-width:100%;display:block}
+.wrap{max-width:1120px;margin:0 auto;padding-inline:max(5vw,16px)}
+.mono{font-family:"Geist Mono",ui-monospace,monospace;font-size:13px;color:var(--soft)}
+section.s{padding-block:clamp(56px,8vw,112px);border-top:1px solid var(--line)}
+.sh{display:flex;flex-direction:column;gap:10px;margin-bottom:32px}
+.sh h2{font-size:clamp(30px,4.4vw,48px)}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);text-decoration:none;font-weight:500;font-size:15px}
+.btn.p{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.btn:hover{border-color:var(--acc)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:9;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:22px;height:64px}
+nav .logo{font-weight:600;text-decoration:none;margin-right:auto}
+nav .logo span{color:var(--acc)}
+nav a.l{text-decoration:none;font-size:15px;color:var(--soft)}
+nav a.l:hover{color:var(--ink)}
+@media(max-width:520px){nav .wrap{gap:14px}nav a.l{font-size:14px}}
+</style>
+<nav><div class="wrap"><a class="logo" href="#top">adam<span>.</span>yusli</a><a class="l" href="#work">Work</a><a class="l" href="#about">About</a><a class="l" href="#contact">Contact</a></div></nav>
+
+<style>
+.hero{padding-block:clamp(48px,9vw,120px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:40px;align-items:center}
+.badge{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border:1px solid var(--line);border-radius:99px;background:var(--card);font-size:14px}
+.badge i{width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 4px color-mix(in srgb,var(--ok) 20%,transparent)}
+.hero h1{font-size:clamp(40px,7vw,76px);margin:22px 0 14px}
+.hero .role{font-size:clamp(18px,2.2vw,22px);color:var(--soft);margin:0}
+.hero .intro{max-width:56ch;margin:18px 0 0}
+.hero .btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.av{width:clamp(170px,24vw,280px);height:auto;aspect-ratio:1;object-fit:cover;border-radius:28px;border:1px solid var(--line);background:#fff;transform:rotate(3deg);box-shadow:0 24px 50px -24px rgb(0 0 0/.4)}
+@media(max-width:720px){.hero .wrap{grid-template-columns:1fr}.av{order:-1;transform:none;width:140px;border-radius:22px}}
+</style>
+<header class="hero" id="top"><div class="wrap">
+  <div>
+    <span class="badge"><i></i>Open to internships · 22 Feb – 7 Aug 2027</span>
+    <h1>Muhammad Adam bin Mohamad Yusli</h1>
+    <p class="role">Software engineering student · Laravel and Flutter developer</p>
+    <p class="intro">I build web and mobile systems that move paper and spreadsheet work online, and I document them properly along the way. Final-year student at Universiti Malaysia Pahang Al-Sultan Abdullah (UMPSA).</p>
+    <div class="btns"><a class="btn p" href="#work">View work →</a><a class="btn" href="https://github.com/edemm76">GitHub</a></div>
+  </div>
+  <img class="av" src="img/adam.jpg" alt="Portrait of Muhammad Adam bin Mohamad Yusli" width="520" height="520">
+</div></header>
+
+<section class="s" id="about"><div class="wrap">
+  <div class="sh"><span class="mono">[01]</span><h2>Web and mobile, end to end.</h2></div>
+  <p style="max-width:68ch;font-size:clamp(17px,1.8vw,19px);margin:0">I take a system from requirements to a working product: I write the SRS, design the architecture and database in the SDD, build it in Laravel or Flutter, and test it against written test cases. I'm most at home turning a real workflow, like a council's permit approvals or a university's attendance, into something people can use from a browser or a phone.</p>
+</div></section>
+
+<style>
+.marq{overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.track{display:flex;gap:12px;width:max-content;animation:mq 40s linear infinite}
+.marq:hover .track{animation-play-state:paused}
+.track span{display:inline-flex;align-items:center;gap:10px;padding:12px 18px;border:1px solid var(--line);border-radius:14px;background:var(--card);font-weight:500;white-space:nowrap}
+.track b{width:28px;height:28px;border-radius:8px;display:grid;place-items:center;font-size:12px;color:#fff}
+@keyframes mq{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.track{flex-wrap:wrap;width:auto}.track span[aria-hidden]{display:none}}
+</style>
+<section class="s" id="stack"><div class="wrap">
+  <div class="sh"><span class="mono">[02]</span><h2>Tech stack</h2></div>
+</div>
+  <div class="marq"><div class="track" id="track"></div></div>
+</section>
+
+<style>
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:18px;background:var(--card);overflow:hidden}
+.card .th{aspect-ratio:16/10;background:color-mix(in srgb,var(--acc) 8%,var(--bg));overflow:hidden;display:flex;align-items:flex-end;justify-content:center;gap:10px;padding:18px 18px 0}
+.card .th img{border-radius:10px 10px 0 0;box-shadow:0 10px 30px -12px rgb(0 0 0/.35)}
+.card .th.ph img{width:30%;border-radius:12px 12px 0 0;border:4px solid var(--ink);border-bottom:0}
+.card .bd{padding:18px 20px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card h3{font-size:22px}
+.card p{margin:0;color:var(--soft);font-size:15px}
+.tech{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:10px}
+.tech span{font-family:"Geist Mono",monospace;font-size:12px;padding:3px 8px;border-radius:6px;border:1px solid var(--line)}
+.card .lk{display:flex;gap:16px;font-size:14px;font-weight:500;padding-top:6px}
+.card .lk a{color:var(--acc);text-decoration:none}
+.more{margin-top:40px;border-top:1px solid var(--line)}
+.more div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.more b{font-weight:500}.more p{margin:0;color:var(--soft);font-size:15px;grid-column:1/-1}
+@media(max-width:600px){.cards{grid-template-columns:1fr}}
+</style>
+<section class="s" id="work"><div class="wrap">
+  <div class="sh"><span class="mono">[03]</span><h2>Selected work</h2></div>
+  <div class="cards">
+    <article class="card">
+      <div class="th"><img src="img/ss-officer.jpg" alt="Speed Selangor officer dashboard"></div>
+      <div class="bd"><span class="mono">Web · Final year project</span><h3>Speed Selangor</h3><p>Takes council planning permission applications online, with officer verification and a 14-day target tracker.</p>
+        <div class="tech"><span>Laravel 12</span><span>PHP</span><span>Bootstrap</span><span>Leaflet</span></div>
+        <div class="lk"><a href="#speed-selangor">Read more →</a><a href="https://github.com/edemm76/speed_selangor">GitHub ↗</a></div></div>
+    </article>
+    <article class="card">
+      <div class="th ph"><img src="img/sa-book.jpg" alt="SA Management System booking screen"><img src="img/sa-code.jpg" alt="Attendance code screen"><img src="img/sa-analytics.jpg" alt="Attendance analytics screen"></div>
+      <div class="bd"><span class="mono">Mobile · Team project</span><h3>SA Management System</h3><p>Turns UMPSA's Open Registration website into one mobile app. I built the attendance module.</p>
+        <div class="tech"><span>Flutter</span><span>Dart</span><span>Firebase</span></div>
+        <div class="lk"><a href="#sa-management">Read more →</a><a href="https://github.com/laimaishuiguode/sepproject">GitHub ↗</a></div></div>
+    </article>
+  </div>
+  <div class="more">
+    <div><b>MySebenarnya System</b><span class="mono">Team project · 2025</span><p>Chief Developer in a three-member team designing a Laravel MVC fact-checking platform where the public submit news and MCMC assigns it to agencies to verify.</p></div>
+    <div><b>Campus Network Hardening</b><span class="mono">Course project · 2026</span><p>Led a four-member team in an authorised vulnerability assessment of a UMPSA faculty network, with a risk matrix and remediation plan.</p></div>
+    <div><b>Cloud migration proposal for Pekan Bank</b><span class="mono">Course project · 2026</span><p>Cloud migration plan for a fictional bank, applying AWS Cloud Practitioner concepts.</p></div>
+  </div>
+</div></section>
+
+<style>
+.cs{padding-block:clamp(48px,7vw,96px);border-top:1px solid var(--line)}
+.cs .top{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:clamp(24px,4vw,56px)}
+.cs h3{font-size:clamp(30px,4vw,44px);margin:8px 0 16px}
+.cs ul.did{padding-left:20px;margin:18px 0 0}.cs ul.did li{margin-bottom:8px}
+dl.f{display:grid;grid-template-columns:auto 1fr;gap:8px 16px;margin:0;padding:20px;border:1px solid var(--line);border-radius:16px;background:var(--card);font-size:15px;align-self:start}
+dl.f dt{color:var(--soft)}dl.f dd{margin:0;font-weight:500}
+dl.f a{color:var(--acc)}
+.gal{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:24px 0 6px}
+.gal figure{margin:0;flex:0 0 min(80%,600px);scroll-snap-align:start}
+.gal figure img{border-radius:12px;border:1px solid var(--line)}
+.gal.ph figure{flex:0 0 190px}.gal.ph img{border-radius:20px;border:5px solid var(--ink)}
+.gal figcaption{font-size:14px;color:var(--soft);margin-top:8px}
+.gn{display:flex;align-items:center;gap:8px}
+.gn button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:17px;cursor:pointer}
+.arch{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:24px}
+.arch div{padding:16px;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+.arch div.m{border-color:var(--acc)}
+.arch b{display:block;margin-bottom:6px}
+.arch ul{margin:0;padding-left:18px;font-size:14px;color:var(--soft)}
+@media(max-width:820px){.cs .top{grid-template-columns:1fr}}
+</style>
+<div class="wrap">
+  <article class="cs" id="speed-selangor">
+    <div class="top">
+      <div>
+        <span class="mono">Case study · Web</span>
+        <h3>Speed Selangor Management System</h3>
+        <p>Planning permission applications at local councils were tracked with manual files and Excel logs, so some took up to 90 days against Selangor's 14 to 30-day target. I built a system that takes Kebenaran Merancang applications fully online, based on requirements gathered with the Head of the Planning Department at Majlis Perbandaran Kuala Selangor (MPKS).</p>
+        <ul class="did">
+          <li>Two portals in Bahasa Melayu: applicants submit and track, officers verify and decide.</li>
+          <li>Applications with drafts, document uploads, auto-generated file numbers and a 3-stage tracker.</li>
+          <li>Verification checklists, resubmission requests, committee meetings and decision records.</li>
+          <li>Officer dashboard with work queue, overdue list, 14-day warnings, analytics and PDF reports.</li>
+          <li>Site location pinned on an interactive map.</li>
+        </ul>
+      </div>
+      <dl class="f"><dt>Role</dt><dd>Sole developer</dd><dt>Users</dt><dd>Applicants, council officers</dd><dt>Method</dt><dd>Waterfall SDLC</dd><dt>Database</dt><dd>14 tables</dd><dt>Stack</dt><dd>Laravel 12, PHP 8.2, Bootstrap 5, Leaflet, dompdf</dd><dt>Code</dt><dd><a href="https://github.com/edemm76/speed_selangor">edemm76/speed_selangor</a></dd></dl>
+    </div>
+    <div class="gal" id="g1">
+      <figure><img src="img/ss-applicant.jpg" alt="Applicant dashboard" loading="lazy"><figcaption>Applicant dashboard with alerts for documents to fix and upcoming meetings.</figcaption></figure>
+      <figure><img src="img/ss-queue.jpg" alt="Verification queue" loading="lazy"><figcaption>Verification queue, oldest first, counted against the 14-day target.</figcaption></figure>
+      <figure><img src="img/ss-verify.jpg" alt="Verification detail" loading="lazy"><figcaption>Verification page with map pin, processing time and status history.</figcaption></figure>
+      <figure><img src="img/ss-form.jpg" alt="New application form" loading="lazy"><figcaption>New application form with save-as-draft.</figcaption></figure>
+    </div>
+    <div class="gn"><button type="button" data-g="g1" data-d="-1" aria-label="Previous screenshot">←</button><button type="button" data-g="g1" data-d="1" aria-label="Next screenshot">→</button><span class="mono">Screenshots use sample data</span></div>
+  </article>
+
+  <article class="cs" id="sa-management">
+    <div class="top">
+      <div>
+        <span class="mono">Case study · Mobile</span>
+        <h3>SA Management System</h3>
+        <p>Students used separate systems for Open Registration, co-curriculum, attendance and fees. Our four-member team combined them into one mobile app. Each member developed a module, then we integrated them.</p>
+        <ul class="did">
+          <li>My module, Curriculum and Co-curriculum Attendance: about 1,600 lines of Dart across 16 files, covering models, Provider controllers and 7 student and lecturer screens.</li>
+          <li>Students book co-curriculum modules, with double bookings blocked.</li>
+          <li>Lecturers open an attendance session with a time window, and the app generates a random 6-digit code to share in class.</li>
+          <li>Check-in is refused if the code is wrong, the window has closed or the student has already checked in.</li>
+          <li>Attendance analytics per module, with rates below 80% flagged.</li>
+          <li>Executed functional tests for my module, part of 33 system test cases.</li>
+        </ul>
+      </div>
+      <dl class="f"><dt>Role</dt><dd>Developer, attendance module</dd><dt>Team</dt><dd>4 members</dd><dt>When</dt><dd>Apr – Jun 2026</dd><dt>Documents</dt><dd>SRS, SDD, STD</dd><dt>Stack</dt><dd>Flutter, Dart, Provider, Firebase Auth, Cloud Firestore</dd><dt>Code</dt><dd><a href="https://github.com/laimaishuiguode/sepproject">laimaishuiguode/sepproject</a></dd></dl>
+    </div>
+    <div class="gal ph">
+      <figure><img src="img/sa-book.jpg" alt="Book co-curriculum module" loading="lazy"><figcaption>Book a module</figcaption></figure>
+      <figure><img src="img/sa-records.jpg" alt="Attendance records" loading="lazy"><figcaption>Attendance records</figcaption></figure>
+      <figure><img src="img/sa-code.jpg" alt="Generated attendance code" loading="lazy"><figcaption>Lecturer's code</figcaption></figure>
+      <figure><img src="img/sa-analytics.jpg" alt="Attendance analytics" loading="lazy"><figcaption>Analytics</figcaption></figure>
+    </div>
+  </article>
+
+</div>
+
+<style>
+.how{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.how div{padding:22px;border:1px solid var(--line);border-radius:16px;background:var(--card)}
+.how h3{font-size:19px;margin:10px 0 8px}
+.how p{margin:0;color:var(--soft);font-size:15px}
+@media(max-width:900px){.how{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.how{grid-template-columns:1fr}}
+</style>
+<section class="s"><div class="wrap">
+  <div class="sh"><span class="mono">[04]</span><h2>How I build</h2></div>
+  <div class="how">
+    <div><span class="mono">Requirements</span><h3>SRS first</h3><p>Use cases, actors and acceptance rules agreed before any code.</p></div>
+    <div><span class="mono">Design</span><h3>SDD and ERD</h3><p>Architecture, data dictionary and sequence diagrams in draw.io.</p></div>
+    <div><span class="mono">Build</span><h3>Modules in Git</h3><p>Laravel or Flutter, built module by module and integrated through GitHub.</p></div>
+    <div><span class="mono">Test</span><h3>Written test cases</h3><p>Functional test cases in an STD, and user acceptance testing planned with real users.</p></div>
+  </div>
+</div></section>
+
+<style>
+.xp{list-style:none;margin:0;padding:0;counter-reset:x}
+.xp li{display:grid;grid-template-columns:40px 120px minmax(0,1fr) auto;gap:6px 18px;align-items:baseline;padding:20px 0;border-bottom:1px solid var(--line);counter-increment:x}
+.xp li::before{content:counter(x,decimal-leading-zero);font-family:"Geist Mono",monospace;font-size:13px;color:var(--soft)}
+.xp b{font-weight:600;font-size:17px}
+.xp p{margin:4px 0 0;color:var(--soft);font-size:15px}
+.xp .t{font-size:12px;padding:3px 10px;border-radius:99px;border:1px solid var(--line);white-space:nowrap}
+.xp .t.n{border-color:var(--acc);color:var(--acc)}
+@media(max-width:640px){.xp li{grid-template-columns:32px minmax(0,1fr) auto}.xp li .mono{grid-column:2/-1;grid-row:1}.xp li>div{grid-column:2/3}}
+</style>
+<section class="s" id="experience"><div class="wrap">
+  <div class="sh"><span class="mono">[05]</span><h2>Experience</h2></div>
+  <ol class="xp">
+    <li><span class="mono">Feb – Aug 2027</span><div><b>Industrial training</b><p>Looking for an internship placement in software engineering.</p></div><span class="t n">Next</span></li>
+    <li><span class="mono">2023 – now</span><div><b>BCS Software Engineering, UMPSA</b><p>Bachelor of Computer Science (Software Engineering) with Honours. CGPA 3.21.</p></div><span class="t">Study</span></li>
+    <li><span class="mono">2026</span><div><b>Laravel Web Development</b><p>Certificate of Competency, UMPSA. Also AWS Cloud Practitioner Essentials, SAP S/4HANA and ASEAN Foundation AI Career Readiness.</p></div><span class="t">Certified</span></li>
+    <li><span class="mono">2026</span><div><b>Team leader, Campus Network Hardening</b><p>Coordinated a four-member team through an authorised network security assessment.</p></div><span class="t">Leadership</span></li>
+    <li><span class="mono">UMPSA</span><div><b>Stage Manager, Senandika Theatre Club</b><p>Ran rehearsals, cast, crew and backstage. Also acted in two productions and worked on props.</p></div><span class="t">Leadership</span></li>
+    <li><span class="mono">2021 – 2022</span><div><b>Foundation in Engineering, UiTM</b><p>Dean's List in both semesters. CGPA 3.78.</p></div><span class="t">Awards</span></li>
+  </ol>
+</div></section>
+
+<style>
+.ct h2{font-size:clamp(36px,6vw,68px);max-width:16ch}
+.ct .mail{display:inline-block;margin-top:26px;font-size:clamp(20px,3vw,30px);font-weight:500;color:var(--acc);text-decoration:none;border-bottom:2px solid currentColor;overflow-wrap:anywhere}
+footer{border-top:1px solid var(--line);padding-block:40px 48px}
+footer .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;font-size:15px}
+footer h4{margin:0 0 10px;font-size:13px;font-weight:500;color:var(--soft)}
+footer a{display:block;text-decoration:none;padding:3px 0}
+footer a:hover{color:var(--acc)}
+@media(max-width:600px){footer .wrap{grid-template-columns:1fr 1fr}}
+</style>
+<section class="s ct" id="contact"><div class="wrap">
+  <div class="sh"><span class="mono">[06]</span><h2>Get in touch.</h2></div>
+  <p style="max-width:56ch;margin:0;color:var(--soft)">Looking for an intern who can build, document and test? I'd like to hear from you.</p>
+  <a class="mail" href="mailto:adamyusli76@gmail.com">adamyusli76@gmail.com</a>
+</div></section>
+<footer><div class="wrap">
+  <div><h4>Site</h4><a href="#work">Work</a><a href="#about">About</a><a href="#experience">Experience</a></div>
+  <div><h4>Elsewhere</h4><a href="https://github.com/edemm76">GitHub</a><a href="mailto:adamyusli76@gmail.com">Email</a></div>
+  <div><h4>Kuala Selangor, Malaysia</h4><span class="mono" id="clock">--:--</span><p class="mono" style="margin:10px 0 0">© 2026 Adam Yusli</p></div>
+</div></footer>
+
+<script>
+{
+  const stack = [['Laravel','#f9322c'],['PHP','#777bb3'],['Flutter','#02569b'],['Dart','#0175c2'],['Firebase','#f5a400'],['HTML','#e34f26'],['CSS','#1572b6'],['Bootstrap','#7952b3'],['C++','#00599c'],['MySQL','#00758f'],['Git','#f05032'],['GitHub','#24292f'],['AWS','#ff9900'],['Oracle Cloud','#c74634'],['draw.io','#f08705'],['VS Code','#007acc']];
+  const item = ([n, c], h) => `<span${h ? ' aria-hidden="true"' : ''}><b style="background:${c}">${n.slice(0, 2)}</b>${n}</span>`;
+  document.getElementById('track').innerHTML = stack.map(s => item(s, false)).join('') + stack.map(s => item(s, true)).join('');
+
+  for (const b of document.querySelectorAll('.gn button')) {
+    b.addEventListener('click', () => {
+      const g = document.getElementById(b.dataset.g);
+      const w = g.querySelector('figure').getBoundingClientRect().width + 14;
+      g.scrollBy({ left: w * Number(b.dataset.d), behavior: 'smooth' });
+    });
+  }
+
+  const clock = document.getElementById('clock');
+  const tick = () => { clock.textContent = new Intl.DateTimeFormat('en-MY', { hour: '2-digit', minute: '2-digit', timeZone: 'Asia/Kuala_Lumpur' }).format(new Date()) + ' MYT'; };
+  tick(); setInterval(tick, 30000);
+}
+</script>
+</body>
+</html>
